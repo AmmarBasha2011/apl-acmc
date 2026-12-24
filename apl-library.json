@@ -1,0 +1,20 @@
+{
+  "name": "acmc",
+  "package": "acmc",
+  "version": "1.0.0",
+  "title": "مكتبة acmc للغة APL",
+  "description": "مكتبة acmc للغة APL. كلمات عربية للغة APL تلف حزمة acmc.",
+  "entry": "acmc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acmc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acmc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acmc"
+}
